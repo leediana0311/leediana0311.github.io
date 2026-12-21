@@ -1,0 +1,32 @@
+# Site settings — edit these, then save. Changes show up in a minute or two.
+title: Diana Lee
+description: >-
+  Notes from my ML learning journey: what I studied, the questions I had,
+  and how I worked them out.
+author: Diana Lee
+
+# Fill these in (just the username, not the full link). Leave blank to hide.
+github_username:
+linkedin_username:
+
+# Theme (built into GitHub Pages, nothing to install)
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Math: write $$x^2$$ inline, or $$ ... $$ on its own lines for a block
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+# Pages shown in the top menu, in this order
+header_pages:
+  - about.md
+  - resume.md
+
+# Show the first paragraph of each post on the home page
+show_excerpts: true
+
+exclude:
+  - README.md
