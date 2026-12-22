@@ -1,13 +1,13 @@
 # Site settings — edit these, then save. Changes show up in a minute or two.
-title: Diana Lee
+title: Diana (Na Kyoung) Lee
 description: >-
   Notes from my ML learning journey: what I studied, the questions I had,
   and how I worked them out.
 author: Diana Lee
 
 # Fill these in (just the username, not the full link). Leave blank to hide.
-github_username:
-linkedin_username:
+github_username: leediana0311
+linkedin_username: dianaleebrown22
 
 # Theme (built into GitHub Pages, nothing to install)
 theme: minima
