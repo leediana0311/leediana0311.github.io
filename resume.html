@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Diana Lee Resume</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:#000}
+.page{width:8.5in;margin:0 auto;padding:0.4in 0.6in;font-family:'EB Garamond',Georgia,serif;font-size:13.5px;line-height:1.36;color:#000}
+.name{font-size:27px;font-weight:500;letter-spacing:0.01em;margin-bottom:3px}
+.contact{font-size:13px;display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.divider{border:none;border-top:0.75px solid #000;margin:7px 0}
+.section-label{font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin:6px 0 4px}
+.jh{display:flex;justify-content:space-between;align-items:baseline}
+.jt{font-weight:600;font-size:14px}
+.ji{font-style:italic}
+.jm{white-space:nowrap;margin-left:10px;flex-shrink:0}
+.job{margin-bottom:6px}
+ul{padding-left:15px;margin:2px 0 4px}
+li{margin-bottom:1.5px}
+.pub{font-style:italic}
+.pub span{font-style:normal}
+.tag{display:inline}
+.tag:not(:last-child)::after{content:" · "}
+.placeholder{background:#ffe066}
+</style>
+</head><body>
+<div class="page">
+  <div class="name">Na Kyoung (Diana) Lee</div>
+  <div class="contact">
+    <span>New York, NY</span>
+    <span>dianalee.personal@gmail.com</span>
+  </div>
+
+  <hr class="divider">
+  <div class="section-label">Experience</div>
+
+  <div class="job">
+    <div class="jh"><span class="jt">Meta — Instagram</span><span class="jm">New York, NY</span></div>
+
+    <div class="jh" style="margin-top:3px"><span class="ji">IC5 Senior Data Engineer — GPU Capacity &amp; Data Warehouse Efficiency</span><span class="jm">Jul 2024 – Present</span></div>
+    <ul>
+      <li>Built unified source of truth for GPU accounting for inference, training, and throughput efficiency; corrected 12% utilization inflation and 7% over-reporting. Dashboard serves ~100 monthly active users including engineering directors.</li>
+      <li>Ranked 3rd in Instagram's data engineering organization in personal efficiency savings, driving millions of dollars in savings across compute and storage optimization. Led task force reducing pipeline failure rates by ~65%.</li>
+      <li>Built dashboards identifying millions of dollars in savings opportunities through stricter model conversion criteria; surfaced GPU efficiency bottlenecks including streaming multiprocessor (SM) utilization, wasted GPU hours, and job wait times.</li>
+    </ul>
+
+    <div class="jh" style="margin-top:3px"><span class="ji">IC4 Data Engineer — Notes Ranking &amp; Comments Domain</span><span class="jm">Jan 2023 – Jun 2024</span></div>
+    <ul>
+      <li>Built critical ML model features (demographic logging, user interaction history) contributing to a 25% increase in conversations started. Identified training data gaps and flagged logging issues affecting key model features.</li>
+      <li>Owned Comments Data Domain; unblocked product launches (Quick Reply, Avatar Comments). Improved the coverage and accuracy of logging for millions of daily impressions. Partnered with ML engineers to move labels online, upsampling training data from 7% to 100%.</li>
+      <li>Delivered hundreds of kilowatts of capacity savings by mitigating failures, optimizing Spark parameters, and auditing retention; reduced failure compute for the Home product group by 62%.</li>
+    </ul>
+
+    <div class="jh" style="margin-top:3px"><span class="ji">IC3 Data Engineer — Comments Ranking</span><span class="jm">Jul – Dec 2022</span></div>
+    <ul>
+      <li>First data engineer on team; built foundational metrics and logging enabling a major personalized model launch. Defined new metrics (e.g. "Substantive Comments") that helped the team pivot their model tuning objective.</li>
+      <li>Founded the Comments Data Domain across 4 product teams; led cleanup of tens of petabytes of storage, representing 20%+ of product group's total savings.</li>
+    </ul>
+
+    <div class="jh" style="margin-top:3px"><span class="ji">Data Engineering Intern</span><span class="jm">May – Aug 2021</span></div>
+    <ul>
+      <li>Built production datasets creating a single source of truth for business messaging KPIs.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><span class="jt">SAP</span><span class="jm">Seoul, South Korea</span></div>
+    <div class="jh" style="margin-top:3px"><span class="ji">Machine Learning Intern</span><span class="jm">Apr – Sep 2020</span></div>
+    <ul>
+      <li>Developed gradient-boosted decision tree model to predict test suite failures for incoming code changes; proposed ML strategy for automatic fault localization across German, Canadian, and Chinese offices.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><span class="jt">Brown University — Human-Computer Interaction (HCI) Lab</span><span class="jm">Providence, RI</span></div>
+    <div class="jh" style="margin-top:3px"><span class="ji">Research Assistant</span><span class="jm">Aug 2019 – Jan 2022</span></div>
+    <ul>
+      <li>Built REST APIs for a spreadsheet web application; developed an algorithm generating attention-optimized statistics from databases; contributed to publications and NSF grant proposals.</li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+  <div class="section-label">Publication</div>
+  <div class="pub">"Attract &amp; Engage Visitors for Tabular Data Maintenance: A Longitudinal Naturalistic Field Study." <span>Wallace, S. et al. — ACM Conference on Computer-Supported Cooperative Work (CSCW) 2026. <a href="https://doi.org/10.1145/3816901" style="color:#000">doi.org/10.1145/3816901</a></span></div>
+
+  <hr class="divider">
+  <div class="section-label">Education</div>
+  <div class="jh"><span class="jt">Brown University</span><span class="jm">2018 – 2022</span></div>
+  <div class="ji">B.Sc. Applied Mathematics – Computer Science</div>
+  <div>Hartshorne-Hypatia Math Prize Examination — Women's 1st Place (2018)</div>
+
+  <hr class="divider">
+  <div class="section-label">Skills</div>
+  <div>
+    <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Spark</span><span class="tag">Presto</span><span class="tag">Scuba</span><span class="tag">Hack</span><span class="tag">JavaScript</span><span class="tag">Claude</span><span class="tag">OpenClaw</span><span class="tag">data modeling</span><span class="tag">ML infrastructure</span><span class="tag">GPU capacity analytics</span><span class="tag">experiment metrics</span><span class="tag">pipeline development</span>
+  </div>
+</div>
+</body></html>
