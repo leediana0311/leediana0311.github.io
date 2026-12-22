@@ -1,6 +1,8 @@
 ---
 layout: home
-title: Learning log
+title: Learning Log
 ---
 
-I'm a data engineer learning machine learning in public. Each post is one question I ran into while studying: what I first thought, and how I worked it out.
+Hi, I'm Diana. I'm a senior data engineer at Meta, where I work on Instagram. I studied applied math and computer science at Brown.
+
+This is where I write up questions that come up as I study machine learning: what I first thought, and how I worked it out.
