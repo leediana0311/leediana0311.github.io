@@ -21,6 +21,10 @@ The first answer I found was that LLMs read everything as a sequence of tokens. 
 
 But then I wondered why the image couldn't just be one big token. Answering this was an enlightening moment for me.
 
-It's because LLMs work using **attention**: they **score which tokens are the most important to the query.** So turning a whole image into a single token would create a crude summary, instead of letting the model pay attention to parts of it.
+It's because LLMs work using **attention**: each token **scores which other tokens are the most important to it**, and uses them to update its own meaning. For example, in "I sat on the river bank," the word "bank" pays a lot of attention to "river," so the model knows it's not a money bank.
+
+The same thing happens with images. Say I have a photo of my orange cat, Cannoli, lying on an orange blanket. One patch might just be orange fuzz, which could be the cat or the blanket. But when it pays attention to the patches with a pointy ear and whiskers, the model can tell it's part of a cat.
+
+If the whole image were a single token, there would be no separate patches to compare. It would just be a crude summary, instead of letting the model pay attention to parts of it.
 
 An image is also really large. Even a small 224 x 224 color image would have about 150k values (224 x 224 x 3). So encoding all that into one token would lose a lot of detail.
