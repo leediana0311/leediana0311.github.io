@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How do LLMs learn what to pay attention to?"
-date: 2026-12-28
+date: 2026-12-28 12:00:00 +0000
 tags: [llms, attention]
 ---
 
@@ -19,4 +19,4 @@ The cool part is that the next word is already there in the text. So every sente
 
 ## Next steps
 
-I still don't fully get how the model actually calculates these scores. I know it has something to do with "queries" and "keys," so I'm going to watch [3Blue1Brown's video on attention](https://www.youtube.com/watch?v=eMlx5fFNoYc) next.
+I still don't fully get how the model actually calculates these scores or stores what it learns. I know it has something to do with "queries" and "keys," so I'm going to watch [3Blue1Brown's video on attention](https://www.youtube.com/watch?v=eMlx5fFNoYc) next.
