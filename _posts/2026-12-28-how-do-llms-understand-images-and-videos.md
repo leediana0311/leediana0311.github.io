@@ -13,11 +13,11 @@ Basically, an image is split into tiny pieces *(patches)*, and each piece is fed
 
 For a video, it's the same, except each frame is treated as one image. Usually only some of the frames are used, because a video has so many.
 
-## Follow Up Q1: Why break it down into little pieces?
+## Follow-up 1: Why break it down into little pieces?
 
 The first answer I found was that LLMs read everything as a sequence of tokens. In text, a token is a word or part of a word. In an image, each piece is roughly one token. So splitting up the image gives the LLM a sequence it can read.
 
-## Follow Up Q2: Why can't the whole image be one token?
+## Follow-up 2: Why can't the whole image be one token?
 
 But then I wondered why the image couldn't just be one big token. Answering this was an enlightening moment for me.
 
