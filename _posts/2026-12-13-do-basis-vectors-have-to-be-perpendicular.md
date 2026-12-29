@@ -2,6 +2,7 @@
 layout: post
 title: "Do basis vectors have to be perpendicular?"
 date: 2026-12-13
+published: false
 tags: [linear-algebra]
 ---
 
