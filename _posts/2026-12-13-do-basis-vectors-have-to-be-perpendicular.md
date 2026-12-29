@@ -2,32 +2,69 @@
 layout: post
 title: "Do basis vectors have to be perpendicular?"
 date: 2026-12-13
-published: false
 tags: [linear-algebra]
 ---
 
-<!-- Starter template: rewrite everything in [brackets] in your own words, then delete this line. -->
-
-**Where this came from:** [What you were watching or reading when the question came up.]
+I was learning about [gradient descent](https://www.youtube.com/watch?v=IHZwWFHWa-w) and wanted a linear algebra refresher, so I went back to 3Blue1Brown's [video on basis vectors](https://www.youtube.com/watch?v=k7RM-ot2NWY). That's when this question came up.
 
 ## The question
 
-[The question as you first asked it. Your gut said they had to be perpendicular; your brain said they only had to not be parallel.]
-
-## What I figured out
-
-[Your explanation. The example below is here so you can see how math displays. Keep it, change it, or delete it.]
-
-Take $$\vec{v}_1 = (1, 0)$$ and $$\vec{v}_2 = (1, 1)$$. They're at 45° to each other, but you can still reach any point in the plane. For example:
+It makes sense that $$\begin{bmatrix} 1 \\ 0 \end{bmatrix}$$ and $$\begin{bmatrix} 0 \\ 1 \end{bmatrix}$$ are basis vectors. They're the x and y axes, and any vector $$\begin{bmatrix} a \\ b \end{bmatrix}$$ can be expressed as:
 
 $$
-1 \cdot (1, 0) + 2 \cdot (1, 1) = (3, 2)
+a \begin{bmatrix} 1 \\ 0 \end{bmatrix} + b \begin{bmatrix} 0 \\ 1 \end{bmatrix}
 $$
 
-## Why my gut wanted perpendicular
+But do basis vectors have to be perpendicular? My gut said yes, but my brain said they just can't be parallel.
 
-[Why the perpendicular case felt "right": the standard basis, orthonormal bases, reading coordinates off with a dot product.]
+## Working it out
 
-## Still wondering
+Let's take any two vectors, and see if we can combine them to make any other vector:
 
-[Anything left open. Leave this section out if nothing is.]
+$$
+A \begin{bmatrix} a \\ b \end{bmatrix} + B \begin{bmatrix} c \\ d \end{bmatrix} = \begin{bmatrix} e \\ f \end{bmatrix}
+$$
+
+where $$a$$ through $$f$$ are constants. This gives us two equations with two variables, so we should be able to solve for $$A$$ and $$B$$:
+
+$$
+\begin{aligned}
+Aa + Bc &= e \\
+Ab + Bd &= f
+\end{aligned}
+$$
+
+Multiply the first equation by $$\frac{b}{a}$$, so that both equations have $$Ab$$:
+
+$$
+\begin{aligned}
+Ab + B \cdot \frac{cb}{a} &= \frac{eb}{a} \\
+Ab + Bd &= f
+\end{aligned}
+$$
+
+Then subtract the first from the second, and solve for $$B$$:
+
+$$
+\left( d - \frac{cb}{a} \right) B = f - \frac{eb}{a}
+$$
+
+$$
+B = \frac{f - \frac{eb}{a}}{d - \frac{cb}{a}}
+$$
+
+For $$A$$, plug this back in. (This assumes $$a$$ isn't 0. If it is, the first equation is just $$Bc = e$$, which is even easier to solve.)
+
+## When it doesn't work
+
+If $$d = \frac{cb}{a}$$, the denominator is 0 and it won't work. We can rearrange that to:
+
+$$
+\frac{a}{b} = \frac{c}{d}
+$$
+
+So $$a:b = c:d$$, i.e. they're parallel!
+
+So any 2 nonparallel, nonzero vectors can be a basis of 2D space. They don't have to be perpendicular.
+
+The same idea works for N dimensions, but not being parallel isn't enough there. You need N vectors where none of them can be made by combining the others.
