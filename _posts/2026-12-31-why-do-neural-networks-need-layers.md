@@ -32,7 +32,7 @@ It's still just one multiplication and one shift, so the two layers collapse int
 
 ## Follow-up 2: Isn't sigmoid just there to fit everything between 0 and 1?
 
-That's what I thought. Sigmoid does do that, but it's not the main point. Today I learned about another function called **ReLU**. If the input is negative, it becomes 0. Otherwise, it stays the same.
+That's what I thought. Sigmoid does do that, but it's not the main point. Today I revisited another function called **ReLU**. If the input is negative, it becomes 0. Otherwise, it stays the same.
 
 ReLU **lets a neuron stay quiet until a certain threshold is met**. For example, say we want a neuron that only turns on if there's ink at both pixel A and pixel B. We can add them up, use a bias of -1, and then apply ReLU:
 
